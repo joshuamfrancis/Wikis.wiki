@@ -1,13 +1,13 @@
-Welcome to the Wikis wiki!
+## Network Connectivity
+* https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/network-to-amazon-vpc-connectivity-options.html
+* https://docs.aws.amazon.com/directconnect/latest/UserGuide/direct-connect-gateways-intro.html
 
-# Here is a picture of a cat
-![image](https://github.com/user-attachments/assets/64dacebe-7f88-48d7-aff9-991df95db52f)
+## SAML
+* https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_saml.html
 
-## Diet
-Mice
-and other rodents.
 
-## Habitat
-- urban areas
-- wild
-- semi-urban areas
+### Neil's Cheatsheets
+* https://digitalcloud.training/category/aws-cheat-sheets/aws-solutions-architect-professional/
+* https://digitalcloud.training/aws-direct-connect/
+* https://digitalcloud.training/aws-directory-services/
+* https://digitalcloud.training/aws-iam/
