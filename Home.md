@@ -1,6 +1,6 @@
 ## AWS Config
 ### Managing Config in Organisations
-https://docs.aws.amazon.com/config/latest/developerguide/config-rule-multi-account-deployment.html
+* https://docs.aws.amazon.com/config/latest/developerguide/config-rule-multi-account-deployment.html
 
 ## Network Connectivity
 * https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/network-to-amazon-vpc-connectivity-options.html
