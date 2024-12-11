@@ -1,12 +1,12 @@
 ## Health Checks
-https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-values-latency.html#rrsets-values-latency-associate-with-health-check
-https://aws.amazon.com/blogs/aws/domain-name-health-checks-for-route-53/
+* https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-values-latency.html#rrsets-values-latency-associate-with-health-check
+* https://aws.amazon.com/blogs/aws/domain-name-health-checks-for-route-53/
 
 ## EKS
-https://docs.aws.amazon.com/prescriptive-guidance/latest/ha-resiliency-amazon-eks-apps/spread-workloads.html
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/ha-resiliency-amazon-eks-apps/spread-workloads.html
 
 ## Session Manager
-https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ssm-43k9
+* https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ssm-43k9
 
 ## AWS Config
 ### Managing Config in Organisations
@@ -22,6 +22,9 @@ https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ss
 
 ## API G/way
 https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-resource-policies-examples.html
+
+## Route53
+* Inbound resolver
 
 ### Neil's Cheatsheets
 * https://digitalcloud.training/category/aws-cheat-sheets/aws-solutions-architect-professional/
