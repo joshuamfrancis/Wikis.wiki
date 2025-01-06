@@ -37,7 +37,7 @@ sudo sysctl --system
 
 6. Install containerd:
 ```bash
-sudo apt-get update && sudo apt-get install -y contained
+sudo apt-get update && sudo apt-get install -y containerd
 ```
 
 7. Create a default configuration file for containerd:
