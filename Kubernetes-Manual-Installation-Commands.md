@@ -9,7 +9,6 @@ sudo apt-get update
 
 2. Create a configuration file for containerd:
 ```bash
-Copy code
 cat <<EOF | sudo tee /etc/modules-load.d/containerd.conf
 overlay
 br_netfilter
@@ -73,19 +72,21 @@ sudo sed -i '/ swap / s/^\(.*\)$/#\1/g' /etc/fstab
 
 13. Install dependency packages:
 ```bash
-sudo apt-get update && sudo apt-get install -y apt-transport-https curl
+sudo apt-get update && sudo apt-get install -y apt-transport-https curl gpg
 ```
 
 14. Download and add GPG key:
 ```bash
-curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+# curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.32/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg
 ```
 
 15. Add Kubernetes to repository list:
 ```bash
-cat <<EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
-deb https://apt.kubernetes.io/ kubernetes-xenial main
-EOF
+# cat <<EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
+# deb https://apt.kubernetes.io/ kubernetes-xenial main
+#EOF
+echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.32/deb/ /' | sudo tee /etc/apt/sources.list.d/kubernetes.list
 ```
 
 16. Update package listings:
@@ -94,12 +95,14 @@ sudo apt-get update
 ```
 17. Install Kubernetes packages (Note: **If you get a dpkg lock message, just wait a minute or two before trying the command again**):
 ```bash
-sudo apt-get install -y kubelet=1.24.0-00 kubeadm=1.24.0-00 kubectl=1.24.0-00
+# sudo apt-get install -y kubelet=1.24.0-00 kubeadm=1.24.0-00 kubectl=1.24.0-00
+sudo apt-get install -y kubelet kubeadm kubectl
 ```
 
 18. Turn off automatic updates:
 ```bash
 sudo apt-mark hold kubelet kubeadm kubectl
+sudo systemctl enable --now kubelet
 ```
 
 **Log into both Worker Nodes to perform previous steps 1 to 18.**
