@@ -1,3 +1,8 @@
+# Digital Ocean Droplet Creation
+OS: Ubuntu 24.10 x64
+Basic plan, Regular CPU, select the smallest 2 CPU option.
+Set password authentication.
+
 # Kubernetes Installation Process
 
 ## Install Kubernetes on Master Node
