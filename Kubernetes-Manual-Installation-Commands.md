@@ -82,15 +82,11 @@ sudo apt-get update && sudo apt-get install -y apt-transport-https curl gpg
 ```
 
 14. Download and add GPG key:
-# curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
 ```bash
 curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.32/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg
 ```
 
-15. Add Kubernetes to repository list:
-# cat <<EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
-# deb https://apt.kubernetes.io/ kubernetes-xenial main
-#EOF
+15. Add Kubernetes to the repository list:
 ```bash
 echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.32/deb/ /' | sudo tee /etc/apt/sources.list.d/kubernetes.list
 ```
@@ -100,7 +96,6 @@ echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.
 sudo apt-get update
 ```
 17. Install Kubernetes packages (Note: **If you get a dpkg lock message, just wait a minute or two before trying the command again**):
-# sudo apt-get install -y kubelet=1.24.0-00 kubeadm=1.24.0-00 kubectl=1.24.0-00
 ```bash
 sudo apt-get install -y kubelet kubeadm kubectl
 ```
