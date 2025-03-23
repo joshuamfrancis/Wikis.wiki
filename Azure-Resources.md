@@ -1,6 +1,8 @@
 Virtual machines
 Create a Ubuntu VM with userdata that will install nginx server.
-`#cloud-config
+
+```yaml
+#cloud-config
 package_upgrade: true
 packages:
   - nginx
@@ -22,4 +24,4 @@ runcmd:
   - systemctl enable nginx
   - systemctl start nginx
   - systemctl restart nginx
-`
+```
