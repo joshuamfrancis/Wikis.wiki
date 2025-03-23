@@ -1,12 +1,6 @@
-## Kubernetes Installation Process
-* https://github.com/joshuamfrancis/Wikis/wiki/Kubernetes-Manual-Installation-Commands
+# Index
 
-## Linux
-* https://github.com/joshuamfrancis/Wikis/wiki/Installing-Docker-on-Ubuntu-server
-
-## Route53
-* Inbound resolver
-
+## AWS references
 ## Health Checks
 * https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-values-latency.html#rrsets-values-latency-associate-with-health-check
 * https://aws.amazon.com/blogs/aws/domain-name-health-checks-for-route-53/
@@ -39,6 +33,21 @@ https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-resource
 
 ## SAML
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_saml.html
+
+## Azure references
+- https://github.com/joshuamfrancis/Wikis/wiki/Azure-Resources
+## Google Cloud references
+- todo, will add later.
+
+## Kubernetes Installation Process
+* https://github.com/joshuamfrancis/Wikis/wiki/Kubernetes-Manual-Installation-Commands
+
+## Linux
+* https://github.com/joshuamfrancis/Wikis/wiki/Installing-Docker-on-Ubuntu-server
+
+## Route53
+* Inbound resolver
+
 
 ### Neil's Cheatsheets
 * https://digitalcloud.training/category/aws-cheat-sheets/aws-solutions-architect-professional/
