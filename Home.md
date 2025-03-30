@@ -4,6 +4,9 @@
 Cloudformation
 VPC https://github.com/joshuamfrancis/aws-network-infra/blob/main/vpc-with-public-subnet.yaml
 
+## AWS SQS with Java springboot
+https://github.com/sudkvij/sqsconsumer.git
+
 ## Batch Publish SQS Messages
 https://github.com/joshuamfrancis/Wikis/wiki/AWS-SQS-%E2%80%90-CLI-publish-batch-messages
 
