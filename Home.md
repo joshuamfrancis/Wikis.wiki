@@ -6,6 +6,12 @@ VPC https://github.com/joshuamfrancis/aws-network-infra/blob/main/vpc-with-publi
 
 ## AWS SQS with Java springboot
 https://github.com/sudkvij/sqsconsumer.git
+Steps:
+Create run configuration. specify target as `clean package`. Select 'skip test'
+![image](https://github.com/user-attachments/assets/c9b6f046-491a-4e82-9542-330f5dbf7f73)
+Once .jar file is created.
+Run docker build.Follow push command instructions from ECR console
+
 
 ## Batch Publish SQS Messages
 https://github.com/joshuamfrancis/Wikis/wiki/AWS-SQS-%E2%80%90-CLI-publish-batch-messages
