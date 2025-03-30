@@ -4,6 +4,9 @@
 Cloudformation
 VPC https://github.com/joshuamfrancis/aws-network-infra/blob/main/vpc-with-public-subnet.yaml
 
+## Batch Publish SQS Messages
+https://github.com/joshuamfrancis/Wikis/wiki/AWS-SQS-%E2%80%90-CLI-publish-batch-messages
+
 ## Health Checks
 * https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-values-latency.html#rrsets-values-latency-associate-with-health-check
 * https://aws.amazon.com/blogs/aws/domain-name-health-checks-for-route-53/
