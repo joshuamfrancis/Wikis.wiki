@@ -20,3 +20,6 @@ Note: The Id should be unique.
         {"Id": "Batch-hf1", "MessageBody": "{\"message\": \"Hello world from batch-1!\"}"}
 ]
 ```
+
+## Steps to create cloudwatch alarm.
+Refer : https://github.com/joshuamfrancis/Wikis/wiki/CloudWatch-Alarm-for-SQS 
