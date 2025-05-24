@@ -16,7 +16,7 @@
 </details>
 # Security
 <details>
-    <summary>Guard Duty</summary>
+  <summary>Guard Duty</summary>
     ### Default Sources
     - CloudTrail
     - VPC Flow logs
