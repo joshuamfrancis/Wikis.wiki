@@ -1,22 +1,18 @@
-<details>
-  <summary>Click me</summary>
-  
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-</details>
-
-<h1>Security</h1>
+# Security
 <details>
   <summary>Guard Duty</summary>
+  
   ### Default Sources
-  - CloudTrail
-  - VPC Flow logs
-  - DNS logs
+  1. CloudTrail Logs
+  2. VPC Flow logs
+  3. DNS Logs
   ### Optional Sources
-  - S3 Logs, EBS Volumes, RDS /Aurora Login actitivity / Lambda Network activity / EKS Audit logs, runtime monitoring.
+  1. DNS Logs
+     * S3 logs
+     * EBS volumes
+     * Lambda Network activity
+     * RDS/ Aurora Login activity
+     * EKS Audit logs, runtime monitoring
 </details>
 
 ## Diet
