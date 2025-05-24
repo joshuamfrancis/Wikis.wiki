@@ -6,23 +6,17 @@
   2. Bar
      * Baz
      * Qux
-
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
 </details>
-# Security
+
+<h1>Security</h1>
 <details>
   <summary>Guard Duty</summary>
-    ### Default Sources
-    - CloudTrail
-    - VPC Flow logs
-    - DNS logs
-    ### Optional Sources
-     S3 Logs, EBS Volumes, RDS /Aurora Login actitivity / Lambda Network activity / EKS Audit logs, runtime monitoring.
+  ### Default Sources
+  - CloudTrail
+  - VPC Flow logs
+  - DNS logs
+  ### Optional Sources
+  - S3 Logs, EBS Volumes, RDS /Aurora Login actitivity / Lambda Network activity / EKS Audit logs, runtime monitoring.
 </details>
 
 ## Diet
