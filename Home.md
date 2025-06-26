@@ -1,5 +1,8 @@
 # Index
 
+## Tryouts
+https://github.com/joshuamfrancis/Wikis/wiki/Tryout
+
 ## AWS references
 Cloudformation
 VPC https://github.com/joshuamfrancis/aws-network-infra/blob/main/vpc-with-public-subnet.yaml
